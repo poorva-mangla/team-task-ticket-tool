@@ -24,6 +24,8 @@ TeamFlow is a task and ticket management website that helps teams track daily wo
 ```text
 TeamFlow/
 └── index.html
+└── styles.css
+└── script.js
 ```
 
 ## How to Run
